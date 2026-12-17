@@ -1,0 +1,27 @@
+{
+  "name": "タイキメヤス｜PM2.5・AQIと屋外活動の判断",
+  "short_name": "タイキメヤス",
+  "description": "PM2.5やAQI（空気の質の指数）の数字を入れると、体育・休み時間・部活動・窓あけをどうするかが出ます。中国とアメリカの基準の指数を相互に直し、学校で決めた基準に変えられます。毎日の記録とグラフ、ぜんそくなど配慮のいる子の目安、保護者・先",
+  "id": "/taiki-meyasu/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0369a1",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
